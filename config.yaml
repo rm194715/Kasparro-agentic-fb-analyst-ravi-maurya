@@ -1,0 +1,19 @@
+project_name: "Kasparro Agentic Marketing Analyst"
+version: "1.0"
+
+agents:
+  data_agent: true
+  insight_agent: true
+  evaluator_agent: true
+  creative_agent: true
+  planner_agent: true
+
+model:
+  name: "gpt-4.1-mini"
+
+output:
+  save_path: "outputs/result.json"
+
+dataset:
+  path: "/Users/ravimaurya/Downloads/synthetic_fb_ads_undergarments.csv"
+
